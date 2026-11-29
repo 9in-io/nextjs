@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+
+- Works with `@9in-io/sdk` 0.5 too, so an app that also uses its MCP helper (`createProtectedResource`) keeps a single copy of the SDK. No other change.
+
 ## 0.3.0
 
 Needs `@9in-io/sdk` 0.4.0.
